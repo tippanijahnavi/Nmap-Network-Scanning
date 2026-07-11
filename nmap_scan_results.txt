@@ -1,0 +1,74 @@
+Nmap Network Scan Results
+=========================
+
+Target IP:
+192.168.220.128
+
+
+1. Basic Scan
+
+Command Used:
+nmap 192.168.220.128
+
+
+Result:
+Host is up.
+
+Open Ports:
+No open ports detected.
+
+Security Analysis:
+No active network services were exposed.
+No externally accessible services were found.
+
+
+----------------------------------
+
+
+2. Service Version Scan
+
+Command Used:
+nmap -sV 192.168.220.128
+
+
+Result:
+Service detection scan completed.
+
+Open Services:
+No services detected.
+
+
+Security Analysis:
+No running services were identified, therefore
+there are no service-related vulnerabilities.
+
+
+----------------------------------
+
+
+3. OS Detection Scan
+
+Command Used:
+sudo nmap -O 192.168.220.128
+
+
+Result:
+OS detection completed.
+
+Detected Operating System:
+Linux (Kali Linux)
+
+
+----------------------------------
+
+
+Overall Security Analysis:
+
+The scanned machine has no open ports,
+which reduces the possible attack surface.
+
+Recommendations:
+- Disable unnecessary services.
+- Use firewall protection.
+- Regularly perform security scans.
+- Keep the operating system updated.
